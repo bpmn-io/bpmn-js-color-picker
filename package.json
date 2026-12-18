@@ -30,8 +30,8 @@
     "eslint": "^9.27.0",
     "eslint-plugin-bpmn-io": "^2.2.0",
     "npm-run-all2": "^9.0.0",
-    "webpack": "^5.99.8",
-    "webpack-cli": "^7.0.0",
+    "webpack": "^5.101.0",
+    "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.0.0"
   },
   "peerDependencies": {
